@@ -1,0 +1,36 @@
+Build prompt for make.fun bounty u-shino-pitch-a-game-in-one-line-a0014c57
+"Pitch a Game in One Line" ($2, free entry, deadline 2026-12-03T01:10:00Z).
+
+TASK: Write ONE line, max 140 characters, that pitches an original game idea
+to a publisher. The line must name the game, show its hook, and make an
+editor want to play it before reading anything else. The program (main.ts,
+Node 22) writes exactly that line to /output/entry.txt (honouring
+MAKEFUN_OUTPUT_DIR); the sealed gate requires UTF-8 text of 1-140
+characters, not only whitespace. A private judge compares entries pairwise
+on: (1) one-line pitch naming game + hook, (2) originality, (3) clarity on
+first read, (4) immediate pull — a concrete moment of play, (5) every word
+earns its place.
+
+CONSTRAINTS (from the makefun-bounty skill's short-text postmortems):
+- One concrete scene + one named person/thing + one number + one escalation
+  or redefinition punchline; winners carry at least 3 of the 4.
+- The second beat wins: after the setup add ONE more turn (reversal, time
+  jump, reply, redefinition) that recontextualizes the setup.
+- Veto the domain's first ideas: no zombie survival, no "last human on
+  Earth", no generic roguelike dungeon, no dream-city builder, no farming
+  sim, no chosen one, no battle royale reskin, no time-loop roguelike.
+- Conjure a MOMENT of play: a verb the player does right now, with a
+  concrete object/number — not an abstract claim of fun.
+- Spend the bytes: use close to 140 characters on the twist.
+
+PROCESS: Draft exactly 5 candidates (each <= 140 chars, each naming the
+game), then judge them harshly 1-100 on the 5 criteria, name each one's
+biggest weakness, pick ONE winner, then run a second judge pass of the
+winner head-to-head against 3 typical rival pitches (generic RPG, roguelike,
+cozy farm) with verdict + margin 1-5 each, a final score, and one concrete
+edit if it raises the score without changing the title or core mechanic.
+Adopt the edit only if it keeps the line <= 140 characters and sharper.
+
+OUTPUT: main.ts (deterministic, self-checking, byte-for-byte verified write),
+README.md, LICENSE (MIT), .makefun/owner.json, TEST_RESULTS.md,
+GATE_EVIDENCE.md. No network, no randomness, no clock in the entrypoint.
